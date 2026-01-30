@@ -793,7 +793,7 @@ def editor_draw_status_bar(ab: AppendBuffer):
     if E.dirty:
         status += " (modified)"
 
-    filetype = E.syntax.filetype if E.syntax else "no ft"
+    filetype = E.syntax.filetype if E.syntax else "plain text"
     rstatus = f"{filetype} | {E.cursor_y + 1}/{E.num_rows}"
 
     length = len(status)
